@@ -56,11 +56,12 @@ My research interests include:
 - *2021-22* Academic Performance Scholarship, Class A (Top 1%)
 
 # 📖 Educations
+<!-- - *2029.09 - Present*, Ph.D. in Computer Science, Carnegie Mellon University -->
 - *2026.09 - Present*, M.S. in Computer Science, Shanghai Jiao Tong University
 - *2021.09 - 2025.07*, B.S. in Data Science (Computer Science Stream), The Chinese University of Hong Kong, Shenzhen
 
 # 💻 Internships & Work 
-<!-- - *2026.10 - Present*, [Tencent](https://hunyuan.tencent.com/research?page=1), Hunyuan Speech Team, Shanghai, China. Research Intern. -->
+- *2026.10 - Present*, [Tencent](https://hunyuan.tencent.com/research?page=1), Hunyuan Speech Team, Shanghai, China. Research Intern.
 - *2024.11 - 2024.12*, [Shenzhen Research Institute of Big Data](https://www.sribd.cn/en), Shenzhen, China. Research Intern.
 - *2024.08 - 2025.12*, CUHK-Shenzhen, School of Data Science, Shenzhen, China. Research Assistant, Advisor: [Prof. Zhizheng Wu](https://drwuz.com/).
 - *2024.07 - 2025.12*, [Mel Lab](https://mellab.ai/). Project Manager, Client: DSO National Laboratories.
