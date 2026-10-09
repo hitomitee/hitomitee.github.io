@@ -15,8 +15,11 @@ main:
   - title: "Educations"
     url: "/#-educations"
     
+  - title: "Experiences"
+    url: "/#-experiences"
+   
   # - title: "Invited Talks"
   #   url: "/#-invited-talks"
-
-  - title: "Internships & Work"
-    url: "/#-internships--work"
+  
+  # - title: "Internships & Work"
+  #   url: "/#-internships--work"

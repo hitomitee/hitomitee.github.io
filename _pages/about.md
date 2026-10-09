@@ -18,19 +18,19 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # 👋 About me
-I am a master's student at Shanghai Jiao Tong University, supervised by [Prof. Xie Chen](https://chenxie95.github.io/en). Prior to that, I received my B.S. degree from the Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen), advised by [Prof. Zhizheng Wu](https://drwuz.com/).
+I am a master's student at Shanghai Jiao Tong University, supervised by [Prof. Xie Chen](https://chenxie95.github.io/en). Prior to that, I received my B.S. degree from the Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen).
 
 My research interests include: 
-- Multilingual Speech Recognition
-- Speech Synthesis and Evaluation
+- Speech Recognition, Synthesis, and Evaluation
 - Audio Deepfake Detection
 
 # 🔥 Milestones
 <!-- - *2026.10*: I join Tencent Hunyuan Speech Team as a research intern. -->
+<!-- - *2027.05*: My first paper of Speech Recognition is accepted by **ACL 2027**. -->
 - *2026.10*: I join Tencent Hunyuan Speech Team as a research intern.
 - *2026.01*: My first paper of Text-to-Speech Evaluation is accepted by **ICASSP 2026**.
 - *2024.11*: I join Shenzhen Research Institute of Big Data as a research intern.
-- *2024.08*: I join Professor Zhizheng Wu's lab as a research assistant.
+- *2024.08*: I start my research journey at CUHK-Shenzhen as a research assistant.
 
 # 📝 Publications 
 
@@ -60,8 +60,8 @@ My research interests include:
 - *2026.09 - Present*, M.S. in Computer Science, Shanghai Jiao Tong University
 - *2021.09 - 2025.07*, B.S. in Data Science (Computer Science Stream), The Chinese University of Hong Kong, Shenzhen
 
-# 💻 Internships & Work 
+# 💻 Experience 
 - *2026.10 - Present*, [Tencent](https://hunyuan.tencent.com/research?page=1), Hunyuan Speech Team, Shanghai, China. Research Intern.
-- *2024.11 - 2024.12*, [Shenzhen Research Institute of Big Data](https://www.sribd.cn/en), Shenzhen, China. Research Intern.
+- *2024.11 - 2025.04*, [Shenzhen Research Institute of Big Data](https://www.sribd.cn/en), Shenzhen, China. Research Intern.
 - *2024.08 - 2025.12*, CUHK-Shenzhen, School of Data Science, Shenzhen, China. Research Assistant, Advisor: [Prof. Zhizheng Wu](https://drwuz.com/).
-- *2024.07 - 2025.12*, [Mel Lab](https://mellab.ai/). Project Manager, Client: DSO National Laboratories.
+<!-- - *2024.07 - 2025.12*, [Mel Lab](https://mellab.ai/). Project Manager, Client: DSO National Laboratories. -->
