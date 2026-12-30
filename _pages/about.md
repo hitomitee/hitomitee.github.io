@@ -18,15 +18,15 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # 👋 About me
-I am a master's student at Shanghai Jiao Tong University, supervised by [Prof. Xie Chen](https://chenxie95.github.io/en). Prior to that, I received my B.S. degree from the Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen).
+I am a master's student at Shanghai Jiao Tong University and a member of [X-LANCE Lab](https://x-lance.github.io/), advised by [Prof. Xie Chen](https://chenxie95.github.io/en). I received my B.S. degree from the Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen).
 
 My research interests include: 
-- Speech Recognition, Synthesis, and Evaluation
-- Audio Deepfake Detection
+- Speech Recognition, Synthesis and Evaluation
+- Omni Language Models
 
 # 🔥 Milestones
 <!-- - *2026.10*: I join Tencent Hunyuan Speech Team as a research intern. -->
-<!-- - *2027.05*: My first paper of Speech Recognition is accepted by **ACL 2027**. -->
+<!-- - *2027.05*: My first paper of Speech Recognition is accepted by **Interspeech 2027**. -->
 - *2026.10*: I join Tencent Hunyuan Speech Team as a research intern.
 - *2026.01*: My first paper of Text-to-Speech Evaluation is accepted by **ICASSP 2026**.
 - *2024.11*: I join Shenzhen Research Institute of Big Data as a research intern.
@@ -47,7 +47,7 @@ My research interests include:
 </div>
 
 # 🎖 Honors & Awards
-- *2026-29* Chinese Government Scholarship (Silk Road Program)
+- *2026-29* Chinese Government Scholarship
 - *2024-25* Undergraduate Research Awards
 - *2023* Shenzhen Universiade International Scholarship
 - *2020-23* Guangdong Government Outstanding International Student Scholarship
@@ -55,12 +55,12 @@ My research interests include:
 - *2022-23* Academic Performance Scholarship, Class B (Top 3%)
 - *2021-22* Academic Performance Scholarship, Class A (Top 1%)
 
-# 📖 Educations
+# 📖 Education
 <!-- - *2029.09 - Present*, Ph.D. in Computer Science, Carnegie Mellon University -->
 - *2026.09 - Present*, M.S. in Computer Science, Shanghai Jiao Tong University
 - *2021.09 - 2025.07*, B.S. in Data Science (Computer Science Stream), The Chinese University of Hong Kong, Shenzhen
 
-# 💻 Experience 
+# 💻 Experience
 - *2026.10 - Present*, [Tencent](https://hunyuan.tencent.com/research?page=1), Hunyuan Speech Team, Shanghai, China. Research Intern.
 - *2024.11 - 2025.04*, [Shenzhen Research Institute of Big Data](https://www.sribd.cn/en), Shenzhen, China. Research Intern.
 - *2024.08 - 2025.12*, CUHK-Shenzhen, School of Data Science, Shenzhen, China. Research Assistant, Advisor: [Prof. Zhizheng Wu](https://drwuz.com/).
