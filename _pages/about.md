@@ -21,7 +21,7 @@ redirect_from:
 I am a master's student at Shanghai Jiao Tong University and a member of [X-LANCE Lab](https://x-lance.github.io/), advised by [Prof. Xie Chen](https://chenxie95.github.io/en). I received my B.S. degree from the Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen).
 
 My research interests include: 
-- Speech Recognition, Synthesis and Evaluation
+- Speech and Audio Processing
 - Omni Language Models
 
 # 🔥 Milestones
