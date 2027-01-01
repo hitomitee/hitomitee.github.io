@@ -63,6 +63,6 @@ My research interests include:
 
 # 💻 Experience
 - *2026.10 - Present*, [Tencent](https://hunyuan.tencent.com/research?page=1), Hunyuan Speech Team, Shanghai, China. Research Intern.
-- *2024.11 - 2025.04*, [Shenzhen Research Institute of Big Data](https://www.sribd.cn/en), Shenzhen, China. Research Intern.
-- *2024.08 - 2025.12*, CUHK-Shenzhen, School of Data Science, Shenzhen, China. Research Assistant, Advisor: [Prof. Zhizheng Wu](https://drwuz.com/).
+- *2025.05 - 2025.12*, CUHK-Shenzhen, School of Data Science, Shenzhen, China. Research Assistant, Advisor: [Prof. Zhizheng Wu](https://drwuz.com/).
+- *2024.09 - 2025.04*, [Shenzhen Research Institute of Big Data](https://www.sribd.cn/en), Shenzhen, China. Research Intern.
 <!-- - *2024.07 - 2025.12*, [Mel Lab](https://mellab.ai/). Project Manager, Client: DSO National Laboratories. -->
